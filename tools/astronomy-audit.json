@@ -1,0 +1,8210 @@
+{
+  "stellar-nursery-d4": {
+    "faceValues": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "baseScale": 1.2,
+    "atlas": [
+      2,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 2,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 4,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0928845329552113,
+    "motif": "nebula"
+  },
+  "stellar-nursery-d6": {
+    "faceValues": [
+      3,
+      2,
+      6,
+      1,
+      5,
+      4
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      3,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 150
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0385748846965757,
+    "motif": "nebula"
+  },
+  "stellar-nursery-d8": {
+    "faceValues": [
+      1,
+      5,
+      2,
+      6,
+      7,
+      3,
+      8,
+      4
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      3,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 127
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0085868681516765,
+    "motif": "nebula"
+  },
+  "stellar-nursery-d10": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "0",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 111
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.025705927946306,
+    "motif": "nebula"
+  },
+  "stellar-nursery-d100": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "80",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "60",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "40",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "00",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "30",
+            "font_px": 78
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "50",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "90",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "70",
+            "font_px": 72
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0257059239662865,
+    "motif": "nebula"
+  },
+  "stellar-nursery-d12": {
+    "faceValues": [
+      1,
+      2,
+      6,
+      5,
+      9,
+      3,
+      11,
+      7,
+      12,
+      4,
+      10,
+      8
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 134
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0044089670921115,
+    "motif": "nebula"
+  },
+  "stellar-nursery-d20": {
+    "faceValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      19
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      5,
+      4
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 12,
+        "value": 13,
+        "labels": [
+          {
+            "label": "13",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 13,
+        "value": 14,
+        "labels": [
+          {
+            "label": "14",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 14,
+        "value": 15,
+        "labels": [
+          {
+            "label": "15",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 15,
+        "value": 16,
+        "labels": [
+          {
+            "label": "16",
+            "font_px": 104
+          }
+        ]
+      },
+      {
+        "face": 16,
+        "value": 17,
+        "labels": [
+          {
+            "label": "17",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 17,
+        "value": 18,
+        "labels": [
+          {
+            "label": "18",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 18,
+        "value": 20,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 19,
+        "value": 19,
+        "labels": [
+          {
+            "label": "19",
+            "font_px": 107
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.005945424397263,
+    "motif": "nebula"
+  },
+  "event-horizon-d4": {
+    "faceValues": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "baseScale": 1.2,
+    "atlas": [
+      2,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 2,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 4,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0360472613128862,
+    "motif": "blackhole"
+  },
+  "event-horizon-d6": {
+    "faceValues": [
+      3,
+      2,
+      6,
+      1,
+      5,
+      4
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      3,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 150
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0157830974128397,
+    "motif": "blackhole"
+  },
+  "event-horizon-d8": {
+    "faceValues": [
+      1,
+      5,
+      2,
+      6,
+      7,
+      3,
+      8,
+      4
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      3,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 127
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0360472384053268,
+    "motif": "blackhole"
+  },
+  "event-horizon-d10": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "0",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 111
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0360472293959728,
+    "motif": "blackhole"
+  },
+  "event-horizon-d100": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "80",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "60",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "40",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "00",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "30",
+            "font_px": 78
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "50",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "90",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "70",
+            "font_px": 72
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.036047243595462,
+    "motif": "blackhole"
+  },
+  "event-horizon-d12": {
+    "faceValues": [
+      1,
+      2,
+      6,
+      5,
+      9,
+      3,
+      11,
+      7,
+      12,
+      4,
+      10,
+      8
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 134
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0256351211338879,
+    "motif": "blackhole"
+  },
+  "event-horizon-d20": {
+    "faceValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      19
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      5,
+      4
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 12,
+        "value": 13,
+        "labels": [
+          {
+            "label": "13",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 13,
+        "value": 14,
+        "labels": [
+          {
+            "label": "14",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 14,
+        "value": 15,
+        "labels": [
+          {
+            "label": "15",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 15,
+        "value": 16,
+        "labels": [
+          {
+            "label": "16",
+            "font_px": 104
+          }
+        ]
+      },
+      {
+        "face": 16,
+        "value": 17,
+        "labels": [
+          {
+            "label": "17",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 17,
+        "value": 18,
+        "labels": [
+          {
+            "label": "18",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 18,
+        "value": 20,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 19,
+        "value": 19,
+        "labels": [
+          {
+            "label": "19",
+            "font_px": 107
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.033740915239961,
+    "motif": "blackhole"
+  },
+  "ringed-giant-d4": {
+    "faceValues": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "baseScale": 1.2,
+    "atlas": [
+      2,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 2,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 4,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0425489849477676,
+    "motif": "saturn"
+  },
+  "ringed-giant-d6": {
+    "faceValues": [
+      3,
+      2,
+      6,
+      1,
+      5,
+      4
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      3,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 150
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0817682966554274,
+    "motif": "saturn"
+  },
+  "ringed-giant-d8": {
+    "faceValues": [
+      1,
+      5,
+      2,
+      6,
+      7,
+      3,
+      8,
+      4
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      3,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 127
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.10444410075461,
+    "motif": "saturn"
+  },
+  "ringed-giant-d10": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "0",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 111
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.1266525721874845,
+    "motif": "saturn"
+  },
+  "ringed-giant-d100": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "80",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "60",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "40",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "00",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "30",
+            "font_px": 78
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "50",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "90",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "70",
+            "font_px": 72
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.1266525570461865,
+    "motif": "saturn"
+  },
+  "ringed-giant-d12": {
+    "faceValues": [
+      1,
+      2,
+      6,
+      5,
+      9,
+      3,
+      11,
+      7,
+      12,
+      4,
+      10,
+      8
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 134
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.062264403567838,
+    "motif": "saturn"
+  },
+  "ringed-giant-d20": {
+    "faceValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      19
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      5,
+      4
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 12,
+        "value": 13,
+        "labels": [
+          {
+            "label": "13",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 13,
+        "value": 14,
+        "labels": [
+          {
+            "label": "14",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 14,
+        "value": 15,
+        "labels": [
+          {
+            "label": "15",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 15,
+        "value": 16,
+        "labels": [
+          {
+            "label": "16",
+            "font_px": 104
+          }
+        ]
+      },
+      {
+        "face": 16,
+        "value": 17,
+        "labels": [
+          {
+            "label": "17",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 17,
+        "value": 18,
+        "labels": [
+          {
+            "label": "18",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 18,
+        "value": 20,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 19,
+        "value": 19,
+        "labels": [
+          {
+            "label": "19",
+            "font_px": 107
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0657962363415345,
+    "motif": "saturn"
+  },
+  "asteroid-belt-d4": {
+    "faceValues": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "baseScale": 1.2,
+    "atlas": [
+      2,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 2,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 4,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.1738917290534374,
+    "motif": "asteroid"
+  },
+  "asteroid-belt-d6": {
+    "faceValues": [
+      3,
+      2,
+      6,
+      1,
+      5,
+      4
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      3,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 150
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.249849615632969,
+    "motif": "asteroid"
+  },
+  "asteroid-belt-d8": {
+    "faceValues": [
+      1,
+      5,
+      2,
+      6,
+      7,
+      3,
+      8,
+      4
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      3,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 127
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.195506889436033,
+    "motif": "asteroid"
+  },
+  "asteroid-belt-d10": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "0",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 111
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2723140081059134,
+    "motif": "asteroid"
+  },
+  "asteroid-belt-d100": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "80",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "60",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "40",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "00",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "30",
+            "font_px": 78
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "50",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "90",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "70",
+            "font_px": 72
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2723140114909188,
+    "motif": "asteroid"
+  },
+  "asteroid-belt-d12": {
+    "faceValues": [
+      1,
+      2,
+      6,
+      5,
+      9,
+      3,
+      11,
+      7,
+      12,
+      4,
+      10,
+      8
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 134
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2367119151534152,
+    "motif": "asteroid"
+  },
+  "asteroid-belt-d20": {
+    "faceValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      19
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      5,
+      4
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 12,
+        "value": 13,
+        "labels": [
+          {
+            "label": "13",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 13,
+        "value": 14,
+        "labels": [
+          {
+            "label": "14",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 14,
+        "value": 15,
+        "labels": [
+          {
+            "label": "15",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 15,
+        "value": 16,
+        "labels": [
+          {
+            "label": "16",
+            "font_px": 104
+          }
+        ]
+      },
+      {
+        "face": 16,
+        "value": 17,
+        "labels": [
+          {
+            "label": "17",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 17,
+        "value": 18,
+        "labels": [
+          {
+            "label": "18",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 18,
+        "value": 20,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 19,
+        "value": 19,
+        "labels": [
+          {
+            "label": "19",
+            "font_px": 107
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2219972425388408,
+    "motif": "asteroid"
+  },
+  "cryovolcanic-moon-d4": {
+    "faceValues": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "baseScale": 1.2,
+    "atlas": [
+      2,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 2,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 4,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.017099426521871,
+    "motif": "ice"
+  },
+  "cryovolcanic-moon-d6": {
+    "faceValues": [
+      3,
+      2,
+      6,
+      1,
+      5,
+      4
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      3,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 150
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0858571627857925,
+    "motif": "ice"
+  },
+  "cryovolcanic-moon-d8": {
+    "faceValues": [
+      1,
+      5,
+      2,
+      6,
+      7,
+      3,
+      8,
+      4
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      3,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 127
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.1563037003771135,
+    "motif": "ice"
+  },
+  "cryovolcanic-moon-d10": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "0",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 111
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0802846690748606,
+    "motif": "ice"
+  },
+  "cryovolcanic-moon-d100": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "80",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "60",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "40",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "00",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "30",
+            "font_px": 78
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "50",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "90",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "70",
+            "font_px": 72
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0802846747959218,
+    "motif": "ice"
+  },
+  "cryovolcanic-moon-d12": {
+    "faceValues": [
+      1,
+      2,
+      6,
+      5,
+      9,
+      3,
+      11,
+      7,
+      12,
+      4,
+      10,
+      8
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 134
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0501000249674441,
+    "motif": "ice"
+  },
+  "cryovolcanic-moon-d20": {
+    "faceValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      19
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      5,
+      4
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 12,
+        "value": 13,
+        "labels": [
+          {
+            "label": "13",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 13,
+        "value": 14,
+        "labels": [
+          {
+            "label": "14",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 14,
+        "value": 15,
+        "labels": [
+          {
+            "label": "15",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 15,
+        "value": 16,
+        "labels": [
+          {
+            "label": "16",
+            "font_px": 104
+          }
+        ]
+      },
+      {
+        "face": 16,
+        "value": 17,
+        "labels": [
+          {
+            "label": "17",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 17,
+        "value": 18,
+        "labels": [
+          {
+            "label": "18",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 18,
+        "value": 20,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 19,
+        "value": 19,
+        "labels": [
+          {
+            "label": "19",
+            "font_px": 107
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0408084654921335,
+    "motif": "ice"
+  },
+  "molten-exoplanet-d4": {
+    "faceValues": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "baseScale": 1.2,
+    "atlas": [
+      2,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 2,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 4,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2106289772672183,
+    "motif": "lava"
+  },
+  "molten-exoplanet-d6": {
+    "faceValues": [
+      3,
+      2,
+      6,
+      1,
+      5,
+      4
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      3,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 150
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.210595003285619,
+    "motif": "lava"
+  },
+  "molten-exoplanet-d8": {
+    "faceValues": [
+      1,
+      5,
+      2,
+      6,
+      7,
+      3,
+      8,
+      4
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      3,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 127
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2106289488287763,
+    "motif": "lava"
+  },
+  "molten-exoplanet-d10": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "0",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 111
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2106289031352204,
+    "motif": "lava"
+  },
+  "molten-exoplanet-d100": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "80",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "60",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "40",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "00",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "30",
+            "font_px": 78
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "50",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "90",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "70",
+            "font_px": 72
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2106289120340021,
+    "motif": "lava"
+  },
+  "molten-exoplanet-d12": {
+    "faceValues": [
+      1,
+      2,
+      6,
+      5,
+      9,
+      3,
+      11,
+      7,
+      12,
+      4,
+      10,
+      8
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 134
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2105606845770365,
+    "motif": "lava"
+  },
+  "molten-exoplanet-d20": {
+    "faceValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      19
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      5,
+      4
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 12,
+        "value": 13,
+        "labels": [
+          {
+            "label": "13",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 13,
+        "value": 14,
+        "labels": [
+          {
+            "label": "14",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 14,
+        "value": 15,
+        "labels": [
+          {
+            "label": "15",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 15,
+        "value": 16,
+        "labels": [
+          {
+            "label": "16",
+            "font_px": 104
+          }
+        ]
+      },
+      {
+        "face": 16,
+        "value": 17,
+        "labels": [
+          {
+            "label": "17",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 17,
+        "value": 18,
+        "labels": [
+          {
+            "label": "18",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 18,
+        "value": 20,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 19,
+        "value": 19,
+        "labels": [
+          {
+            "label": "19",
+            "font_px": 107
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.210560926535112,
+    "motif": "lava"
+  },
+  "grand-tour-d4": {
+    "faceValues": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "baseScale": 1.2,
+    "atlas": [
+      2,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 2,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 4,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.1394154788790507,
+    "motif": "mercury"
+  },
+  "grand-tour-d6": {
+    "faceValues": [
+      3,
+      2,
+      6,
+      1,
+      5,
+      4
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      3,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 150
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.1393835195549922,
+    "motif": "venus"
+  },
+  "grand-tour-d8": {
+    "faceValues": [
+      1,
+      5,
+      2,
+      6,
+      7,
+      3,
+      8,
+      4
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      3,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 127
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.139415477886144,
+    "motif": "mars"
+  },
+  "grand-tour-d10": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "0",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 111
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.1394155038926819,
+    "motif": "earth"
+  },
+  "grand-tour-d100": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "80",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "60",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "40",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "00",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "30",
+            "font_px": 78
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "50",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "90",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "70",
+            "font_px": 72
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.1266525570461865,
+    "motif": "saturn"
+  },
+  "grand-tour-d12": {
+    "faceValues": [
+      1,
+      2,
+      6,
+      5,
+      9,
+      3,
+      11,
+      7,
+      12,
+      4,
+      10,
+      8
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 134
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.1393512470198288,
+    "motif": "neptune"
+  },
+  "grand-tour-d20": {
+    "faceValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      19
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      5,
+      4
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 12,
+        "value": 13,
+        "labels": [
+          {
+            "label": "13",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 13,
+        "value": 14,
+        "labels": [
+          {
+            "label": "14",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 14,
+        "value": 15,
+        "labels": [
+          {
+            "label": "15",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 15,
+        "value": 16,
+        "labels": [
+          {
+            "label": "16",
+            "font_px": 104
+          }
+        ]
+      },
+      {
+        "face": 16,
+        "value": 17,
+        "labels": [
+          {
+            "label": "17",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 17,
+        "value": 18,
+        "labels": [
+          {
+            "label": "18",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 18,
+        "value": 20,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 19,
+        "value": 19,
+        "labels": [
+          {
+            "label": "19",
+            "font_px": 107
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.1393514881225504,
+    "motif": "jupiter"
+  },
+  "wonders-of-the-cosmos-d4": {
+    "faceValues": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "baseScale": 1.2,
+    "atlas": [
+      2,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 2,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 4,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0928845329552113,
+    "motif": "pulsar"
+  },
+  "wonders-of-the-cosmos-d6": {
+    "faceValues": [
+      3,
+      2,
+      6,
+      1,
+      5,
+      4
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      3,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 150
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.249849615632969,
+    "motif": "asteroid"
+  },
+  "wonders-of-the-cosmos-d8": {
+    "faceValues": [
+      1,
+      5,
+      2,
+      6,
+      7,
+      3,
+      8,
+      4
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      3,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 127
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.0279501139238922,
+    "motif": "comet"
+  },
+  "wonders-of-the-cosmos-d10": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "0",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 111
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.025705927946306,
+    "motif": "nebula"
+  },
+  "wonders-of-the-cosmos-d100": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "80",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "60",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "40",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "00",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "30",
+            "font_px": 78
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "50",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "90",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "70",
+            "font_px": 72
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.036047243595462,
+    "motif": "blackhole"
+  },
+  "wonders-of-the-cosmos-d12": {
+    "faceValues": [
+      1,
+      2,
+      6,
+      5,
+      9,
+      3,
+      11,
+      7,
+      12,
+      4,
+      10,
+      8
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 134
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2105606845770365,
+    "motif": "rogue"
+  },
+  "wonders-of-the-cosmos-d20": {
+    "faceValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      19
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      5,
+      4
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 12,
+        "value": 13,
+        "labels": [
+          {
+            "label": "13",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 13,
+        "value": 14,
+        "labels": [
+          {
+            "label": "14",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 14,
+        "value": 15,
+        "labels": [
+          {
+            "label": "15",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 15,
+        "value": 16,
+        "labels": [
+          {
+            "label": "16",
+            "font_px": 104
+          }
+        ]
+      },
+      {
+        "face": 16,
+        "value": 17,
+        "labels": [
+          {
+            "label": "17",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 17,
+        "value": 18,
+        "labels": [
+          {
+            "label": "18",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 18,
+        "value": 20,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 19,
+        "value": 19,
+        "labels": [
+          {
+            "label": "19",
+            "font_px": 107
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.005945424397263,
+    "motif": "supernova"
+  },
+  "starship-systems-d4": {
+    "faceValues": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "baseScale": 1.2,
+    "atlas": [
+      2,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 2,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 4,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "1",
+            "vertex": 0,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "3",
+            "vertex": 1,
+            "font_px": 84
+          },
+          {
+            "label": "4",
+            "vertex": 2,
+            "font_px": 84
+          },
+          {
+            "label": "2",
+            "vertex": 3,
+            "font_px": 84
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.9008195553279839,
+    "motif": "nav"
+  },
+  "starship-systems-d6": {
+    "faceValues": [
+      3,
+      2,
+      6,
+      1,
+      5,
+      4
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      3,
+      2
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 150
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 150
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.5349687339656646,
+    "motif": "armor"
+  },
+  "starship-systems-d8": {
+    "faceValues": [
+      1,
+      5,
+      2,
+      6,
+      7,
+      3,
+      8,
+      4
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      3,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 127
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 127
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.9153374667490308,
+    "motif": "shield"
+  },
+  "starship-systems-d10": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "0",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 111
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 111
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.3165824961522055,
+    "motif": "antimatter"
+  },
+  "starship-systems-d100": {
+    "faceValues": [
+      8,
+      6,
+      2,
+      4,
+      10,
+      1,
+      3,
+      5,
+      9,
+      7
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 8,
+        "labels": [
+          {
+            "label": "80",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 6,
+        "labels": [
+          {
+            "label": "60",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 2,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "40",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 10,
+        "labels": [
+          {
+            "label": "00",
+            "font_px": 84
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 1,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 3,
+        "labels": [
+          {
+            "label": "30",
+            "font_px": 78
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 5,
+        "labels": [
+          {
+            "label": "50",
+            "font_px": 75
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "90",
+            "font_px": 81
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 7,
+        "labels": [
+          {
+            "label": "70",
+            "font_px": 72
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.2210979219555371,
+    "motif": "hyperspace"
+  },
+  "starship-systems-d12": {
+    "faceValues": [
+      1,
+      2,
+      6,
+      5,
+      9,
+      3,
+      11,
+      7,
+      12,
+      4,
+      10,
+      8
+    ],
+    "baseScale": 0.9,
+    "atlas": [
+      4,
+      3
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 134
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 131
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 134
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.7064209551521539,
+    "motif": "sensor"
+  },
+  "starship-systems-d20": {
+    "faceValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      19
+    ],
+    "baseScale": 1.0,
+    "atlas": [
+      5,
+      4
+    ],
+    "tileSize": 384,
+    "faces": [
+      {
+        "face": 0,
+        "value": 1,
+        "labels": [
+          {
+            "label": "1",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 1,
+        "value": 2,
+        "labels": [
+          {
+            "label": "2",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 2,
+        "value": 3,
+        "labels": [
+          {
+            "label": "3",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 3,
+        "value": 4,
+        "labels": [
+          {
+            "label": "4",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 4,
+        "value": 5,
+        "labels": [
+          {
+            "label": "5",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 5,
+        "value": 6,
+        "labels": [
+          {
+            "label": "6",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 6,
+        "value": 7,
+        "labels": [
+          {
+            "label": "7",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 7,
+        "value": 8,
+        "labels": [
+          {
+            "label": "8",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 8,
+        "value": 9,
+        "labels": [
+          {
+            "label": "9",
+            "font_px": 119
+          }
+        ]
+      },
+      {
+        "face": 9,
+        "value": 10,
+        "labels": [
+          {
+            "label": "10",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 10,
+        "value": 11,
+        "labels": [
+          {
+            "label": "11",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 11,
+        "value": 12,
+        "labels": [
+          {
+            "label": "12",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 12,
+        "value": 13,
+        "labels": [
+          {
+            "label": "13",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 13,
+        "value": 14,
+        "labels": [
+          {
+            "label": "14",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 14,
+        "value": 15,
+        "labels": [
+          {
+            "label": "15",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 15,
+        "value": 16,
+        "labels": [
+          {
+            "label": "16",
+            "font_px": 104
+          }
+        ]
+      },
+      {
+        "face": 16,
+        "value": 17,
+        "labels": [
+          {
+            "label": "17",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 17,
+        "value": 18,
+        "labels": [
+          {
+            "label": "18",
+            "font_px": 107
+          }
+        ]
+      },
+      {
+        "face": 18,
+        "value": 20,
+        "labels": [
+          {
+            "label": "20",
+            "font_px": 101
+          }
+        ]
+      },
+      {
+        "face": 19,
+        "value": 19,
+        "labels": [
+          {
+            "label": "19",
+            "font_px": 107
+          }
+        ]
+      }
+    ],
+    "interiorFitMultiplier": 1.4428080120251698,
+    "motif": "command"
+  }
+}

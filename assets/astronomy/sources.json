@@ -1,0 +1,110 @@
+{
+  "mercury": [
+    "https://extension.solarsystemscope.com/textures/download/2k_mercury.jpg",
+    "https://extension.solarsystemscope.com/textures/",
+    "Solar System Scope / NASA data; CC BY 4.0",
+    "observation-derived mapped textures"
+  ],
+  "venus": [
+    "https://extension.solarsystemscope.com/textures/download/2k_venus_atmosphere.jpg",
+    "https://extension.solarsystemscope.com/textures/",
+    "Solar System Scope / NASA data; CC BY 4.0",
+    "observation-derived mapped textures"
+  ],
+  "mars": [
+    "https://extension.solarsystemscope.com/textures/download/2k_mars.jpg",
+    "https://extension.solarsystemscope.com/textures/",
+    "Solar System Scope / NASA data; CC BY 4.0",
+    "observation-derived mapped textures"
+  ],
+  "earth": [
+    "https://extension.solarsystemscope.com/textures/download/2k_earth_daymap.jpg",
+    "https://extension.solarsystemscope.com/textures/",
+    "Solar System Scope / NASA data; CC BY 4.0",
+    "observation-derived mapped textures"
+  ],
+  "saturn": [
+    "https://extension.solarsystemscope.com/textures/download/2k_saturn.jpg",
+    "https://extension.solarsystemscope.com/textures/",
+    "Solar System Scope / NASA data; CC BY 4.0",
+    "observation-derived mapped textures"
+  ],
+  "neptune": [
+    "https://extension.solarsystemscope.com/textures/download/2k_neptune.jpg",
+    "https://extension.solarsystemscope.com/textures/",
+    "Solar System Scope / NASA data; CC BY 4.0",
+    "observation-derived mapped textures"
+  ],
+  "jupiter": [
+    "https://extension.solarsystemscope.com/textures/download/2k_jupiter.jpg",
+    "https://extension.solarsystemscope.com/textures/",
+    "Solar System Scope / NASA data; CC BY 4.0",
+    "observation-derived mapped textures"
+  ],
+  "saturn-ring": [
+    "https://extension.solarsystemscope.com/textures/download/2k_saturn_ring_alpha.png",
+    "https://extension.solarsystemscope.com/textures/",
+    "Solar System Scope / NASA data; CC BY 4.0",
+    "observation-derived ring texture"
+  ],
+  "blackhole": [
+    "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014100/a014146/BH_accretion_disk_viz_desktop.png",
+    "https://science.nasa.gov/svs/black-hole-desktop-and-phone-wallpapers/",
+    "NASA's Goddard Space Flight Center/Jeremy Schnittman",
+    "scientific visualization"
+  ],
+  "nebula": [
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2022/07/STScI-01GA6KKWG229B16K4Q38CH3BXS.png?w=1024&h=593&fit=clip",
+    "https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/",
+    "NASA, ESA, CSA, STScI",
+    "infrared telescope composite"
+  ],
+  "bennu": [
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/b/bennu_dec10.jpg?w=1024&h=968&fit=clip",
+    "https://science.nasa.gov/resource/bennu-mosaic/",
+    "NASA/Goddard/University of Arizona",
+    "spacecraft mosaic"
+  ],
+  "ice": [
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia18/pia18435/PIA18435.jpg?w=1280&h=640&fit=clip",
+    "https://science.nasa.gov/photojournal/color-maps-of-enceladus-2014/",
+    "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute",
+    "spacecraft map"
+  ],
+  "crab": [
+    "https://science.nasa.gov/wp-content/uploads/2023/04/crab-nebula-mosaic-jpg.webp",
+    "https://science.nasa.gov/image-detail/8x10-ai-15/",
+    "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+    "Hubble telescope mosaic"
+  ],
+  "pulsar": [
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2016/07/STScI-01EVVGSFPFDGVVEPD7BV4AJ9D6.tif?w=1024&h=1001&fit=clip",
+    "https://science.nasa.gov/asset/hubble/core-of-the-crab-nebula/",
+    "NASA and ESA; Acknowledgment: J. Hester (ASU) and M. Weisskopf (NASA/MSFC)",
+    "Hubble telescope observation"
+  ],
+  "lava": [
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia22/pia22069/PIA22069.jpg?w=1024&h=576&fit=clip",
+    "https://science.nasa.gov/photojournal/55-cancri-e-with-atmosphere-artists-concept/",
+    "NASA/JPL-Caltech",
+    "artist concept, not a photograph"
+  ],
+  "comet": [
+    "https://science.nasa.gov/wp-content/uploads/2024/07/pia18032-neowise-observes-comet-neowise.jpg",
+    "https://science.nasa.gov/image-detail/pia18032-neowise-observes-comet-neowise/",
+    "NASA/JPL-Caltech",
+    "infrared telescope composite"
+  ],
+  "rogue": [
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a013600/a013644/13644_Rogue_Planet_Comp_ProRes_1920x1080-00351_print.jpg?w=1024&h=576&fit=clip",
+    "https://science.nasa.gov/svs/rogue-planet-animation/",
+    "NASA/JPL-Caltech/R. Hurt (Caltech-IPAC)",
+    "scientific illustration, not photograph"
+  ],
+  "io": [
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26489/PIA26489.jpg?w=1024&h=640&fit=clip",
+    "https://science.nasa.gov/photojournal/nasas-juno-sees-fresh-lava-flows-at-zal-patera/",
+    "NASA/Caltech-JPL/SwRI/LPI/USRA",
+    "spacecraft observation of Io volcanic terrain, proxy for fictional lava world"
+  ]
+}

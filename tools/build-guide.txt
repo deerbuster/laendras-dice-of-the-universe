@@ -1,0 +1,29 @@
+Developer build and verification notes
+======================================
+Python 3 with numpy, scipy, and pillow is required to rebuild the GLB models.
+Run from the module directory:
+    python tools/build_astronomy.py
+Individual models can be regenerated using their filename stem, e.g.
+    python tools/build_astronomy.py event-horizon-d100
+The two build helper files contain common geometry/texture functions; they are not entry points.
+The original image data and source credits are included in assets/astronomy/.
+The source images have been converted/resized to PNG for reproducible builds.
+
+For offline previews (Blender 4.x, not required to install or roll):
+    blender -b -t 10 --python tools/render_universe.py -- standard
+    blender -b -t 10 --python tools/render_universe.py -- deluxe
+    blender -b -t 10 --python tools/render_universe.py -- percentile
+
+Registration and preview-filter tests:
+    node tools/test_registration.mjs
+Full loader/geometry and directed scoring tests with a local unmodified Dice So Nice 6.4.6 ZIP:
+    python tools/verify_dsn_loader.py /path/to/dice-so-nice.zip
+No Dice So Nice library code is bundled.
+
+Verified: 63 paths, nine preset systems, five namespaced collision shapes, controls, showcase isolation,
+GLB loading with DSN 6.4.6 and 7,110 directed score-orientation tests.
+Still needs live Foundry v14 testing: all nine appearance previews, rolling and scoring in the actual
+VTT, low/high GPU modes, transparency and glow under the chosen lighting, performance for multiple
+dice, correct percentile pairing in RMU, and visibility of the credits link.
+The studio previews emulate front-face-only rendering and are not Foundry screenshots.
+See docs/image-credits.html for astronomical sources, modifications, and applicable usage terms.

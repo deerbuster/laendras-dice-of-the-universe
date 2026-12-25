@@ -1,0 +1,35 @@
+{
+  "id": "laendras-dice-of-the-universe",
+  "title": "Laendra's Dice of the Universe",
+  "description": "Nine complete object-first collections with 63 models, original crystal shells, telescope and spacecraft imagery, NASA scientific black-hole visualization, and original fictional machinery. Image attributions included in docs/image-credits.html. Unofficial fan-made module; no institutional endorsement.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Laendra"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "compatibility": {
+          "minimum": "6.4.6"
+        }
+      }
+    ]
+  },
+  "url": "https://github.com/deerbuster/laendras-dice-of-the-universe",
+  "manifest": "https://github.com/deerbuster/laendras-dice-of-the-universe/releases/latest/download/module.json",
+  "download": "https://github.com/deerbuster/laendras-dice-of-the-universe/releases/download/v1.0.0/laendras-dice-of-the-universe.zip",
+  "readme": "https://github.com/deerbuster/laendras-dice-of-the-universe/blob/main/README.md",
+  "bugs": "https://github.com/deerbuster/laendras-dice-of-the-universe/issues"
+}

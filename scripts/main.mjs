@@ -20,7 +20,7 @@ Hooks.once("diceSoNiceReady",dice3d=>{
     try{
         register(dice3d,DiceSystem);
         status="ready";
-        console.info(TITLE+" | 90 astronomy dice registered",THEMES.map(t=>t.systemId));
+        console.info(TITLE+" | 171 astronomy dice registered",THEMES.map(t=>t.systemId));
     }catch(error){
         status="error";
         console.error(TITLE+" | Collection registration failed",error);

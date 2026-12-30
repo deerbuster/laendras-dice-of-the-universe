@@ -23,7 +23,7 @@ const baseScale={d4:1.2,d6:.9,d8:1,d10:.9,d100:.9,d12:.9,d20:1};
 let total=0;
 for(const theme of THEMES){
  let directed=0;
- for(const kind of TYPES.filter(t=>!["d2","dc","df"].includes(t))){
+ for(const kind of TYPES.filter(t=>Object.hasOwn(shapeFor,t))){
   const s=shapeFor[kind],key=theme.key+'-'+kind,entry=audit[key];assert(entry,key);
   const raw=fs.readFileSync(path.join(root,'assets',key+'.glb'));
   const gltf=await new GLTFLoader().parseAsync(raw.buffer.slice(raw.byteOffset,raw.byteOffset+raw.byteLength),'');

@@ -23,15 +23,15 @@ const dice3d={
  addDicePreset(p,s){assert(systems.has(p.system));assert(s===null||colliders.has(s));presets.push([p,s]);assert(fs.existsSync(path.join(root,p.modelFile.split("/").slice(2).join("/"))));}
 };
 register(dice3d,DiceSystem);
-assert.equal(colliders.size,5);assert.equal(systems.size,9);assert.equal(presets.length,63);assert.equal(PRESETS.length,63);
+assert.equal(colliders.size,5);assert.equal(systems.size,9);assert.equal(presets.length,90);assert.equal(PRESETS.length,90);
 for(const theme of THEMES){
  const sys=systems.get(theme.systemId);assert.equal(sys.name,theme.name);
  assert.equal(sys.setting.defaultValue,theme.defaultGlow);assert.equal(sys.setting.id,"glow");
  const ps=presets.filter(([p])=>p.system===theme.systemId);
  assert.deepEqual(ps.map(([p])=>p.type),TYPES);
  for(const [p,s] of ps){
-  assert.equal(s,p.type==="d4"?null:shapes[p.type==="d100"?"d10":p.type].name);
-  assert.equal(p.modelFile,`modules/${ID}/assets/${theme.key}-${p.type}.glb`);
+  assert.equal(s,["d2","dc","d4"].includes(p.type)?null:shapes[p.type==="df"?"d6":p.type==="d100"?"d10":p.type].name);
+  assert.equal(p.modelFile,`modules/${ID}/assets/${theme.key}-${p.type}${["d2","dc","df"].includes(p.type)?"-special":""}.glb`);
   const m={emissiveMap:{}};
   sys.callback(p.type,m,{});assert.equal(m.emissiveIntensity,theme.defaultGlow);
   sys.callback(p.type,m,{systemSettings:{glow:0}});assert.equal(m.emissiveIntensity,0);
@@ -42,7 +42,7 @@ for(const theme of THEMES){
  assert.deepEqual(filterPreviewConfig(cfg).dieTypes,TYPES);
  assert.equal(filterPreviewConfig(cfg,false),cfg);
  assert.equal(filterPreviewConfig({...cfg,role:"damage"}).dieTypes,undefined);
- assert.deepEqual(filterPreviewConfig({...cfg,dieTypes:["d10","d100","d2"]}).dieTypes,["d10","d100"]);
+ assert.deepEqual(filterPreviewConfig({...cfg,dieTypes:["d10","d100","d2"]}).dieTypes,["d10","d100","d2"]);
 }
 // Do not intercept the standard preview or Middle-earth collections.
 for(const system of ["standard","laendras-dice-of-middle-earth.one-ring","laendras-dice-of-middle-earth.rivendell","laendras-dice-of-elona.istan"]){
@@ -59,5 +59,5 @@ enabled=false;cfg={appearance:{global:{system:THEMES[1].systemId}}};await view.s
 let setting,handlers={};globalThis.game={settings:{register(...a){setting=a;},get(){return true;}}};globalThis.Hooks={on(n,f){handlers[n]=f;}};
 registerPreviewFilter();assert.equal(setting[0],ID);assert.equal(setting[1],SETTING);assert.equal(typeof handlers.renderDiceConfig,"function");
 assert.throws(()=>register({...dice3d,addDiceShape:()=>false},DiceSystem),/rejected/);
-console.log("All 63 preset paths, nine themed systems, five namespaced colliders, glow controls and preview isolation passed.");
+console.log("All 90 preset paths, nine themed systems, five namespaced colliders, glow controls and preview isolation passed.");
 

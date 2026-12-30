@@ -1,7 +1,7 @@
 import {ID, TITLE} from "./identity.mjs";
 import {shapes} from "./colliders.mjs";
 export {ID};
-export const TYPES = Object.freeze(["d4","d6","d8","d10","d100","d12","d20"]);
+export const TYPES = Object.freeze(["d2","dc","d4","d6","df","d8","d10","d100","d12","d20"]);
 export const THEMES = Object.freeze([
     {key:"stellar-nursery",name:"Stellar Nursery",setting:"Nebula glow",defaultGlow:0.85},
     {key:"event-horizon",name:"Event Horizon",setting:"Accretion glow",defaultGlow:0.9},
@@ -14,8 +14,8 @@ export const THEMES = Object.freeze([
     {key:"starship-systems",name:"Starship Systems [Deluxe]",setting:"System illumination",defaultGlow:1}
 ].map(t=>Object.freeze({...t,systemId:ID+"."+t.key})));
 export const PRESETS = Object.freeze(THEMES.flatMap(theme=>TYPES.map(type=>Object.freeze({
-    type,system:theme.systemId,modelFile:`modules/${ID}/assets/${theme.key}-${type}.glb`,
-    shape:type==="d4"?null:shapes[type==="d100"?"d10":type].name
+    type,system:theme.systemId,modelFile:`modules/${ID}/assets/${theme.key}-${type}${["d2","dc","df"].includes(type)?"-special":""}.glb`,
+    shape:["d2","dc","d4"].includes(type)?null:shapes[type==="df"?"d6":type==="d100"?"d10":type].name
 }))));
 const originalEmission=new WeakMap();
 export function applyGlow(defaultGlow,type,material,appearance){
